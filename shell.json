@@ -101,7 +101,7 @@
         ],
         "persistent": true,
         "popouts": {
-            "activeWindow": true,
+            "activeWindow": false,
             "statusIcons": true,
             "tray": true
         },
@@ -295,17 +295,6 @@
             {
                 "command": [
                     "autocomplete",
-                    "variant"
-                ],
-                "dangerous": false,
-                "description": "Change the current scheme variant",
-                "enabled": true,
-                "icon": "colors",
-                "name": "Variant"
-            },
-            {
-                "command": [
-                    "autocomplete",
                     "transparency"
                 ],
                 "dangerous": false,
@@ -316,9 +305,9 @@
             },
             {
                 "command": [
-                    "caelestia",
+                    "ipc",
                     "wallpaper",
-                    "-r"
+                    "random"
                 ],
                 "dangerous": false,
                 "description": "Switch to a random wallpaper",
@@ -406,9 +395,8 @@
             },
             {
                 "command": [
-                    "caelestia",
-                    "shell",
-                    "controlCenter",
+                    "ipc",
+                    "nexus",
                     "open"
                 ],
                 "dangerous": false,
@@ -432,7 +420,6 @@
             "actions": false,
             "apps": false,
             "schemes": false,
-            "variants": false,
             "wallpapers": false
         },
         "vimKeybinds": true
@@ -460,8 +447,7 @@
         "lyricsDir": "~/Music/lyrics",
         "mediaGif": "root:/assets/bongocat.gif",
         "noNotifsPic": "root:/assets/dino.png",
-        "sessionGif": "root:/assets/kurukuru.gif",
-        "wallpaperDir": "~/Pictures/Wallpapers"
+        "sessionGif": "root:/assets/kurukuru.gif"
     },
     "services": {
         "audioIncrement": 0.1,
@@ -477,7 +463,6 @@
             }
         ],
         "sensorUnits": "Celsius",
-        "smartScheme": true,
         "visualiserBars": 45,
         "weatherLocation": "",
         "weatherUnits": "Celsius"
