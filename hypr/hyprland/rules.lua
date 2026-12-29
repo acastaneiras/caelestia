@@ -137,10 +137,10 @@ tagged_rule(xwl_popup_tag, {
 -- Special workspaces
 tagged_rule(system_monitor_tag, { "btop" }, "class")
 tagged_rule(music_player_tag, {
-    "feishin|Supersonic|Plexamp",                                            -- Self hosted
-    "Spotify",                                                               -- Spotify
-    "Cider",                                                                 -- Apple music
-    "com.github.th-ch.youtube-music|com-maxrave-simpmusic-MainKt|Metrolist", -- YouTube music
+    "feishin|Supersonic|Plexamp",                                                        -- Self hosted
+    "Spotify",                                                                           -- Spotify
+    "Cider",                                                                             -- Apple music
+    "com.github.th-ch.youtube-music|com-maxrave-simpmusic-MainKt|com.metrolist.desktop", -- YouTube music
 }, "class")
 tagged_rule(music_player_tag, {
     "Spotify|Spotify Free" -- Spotify wayland, it has no class for some reason
@@ -216,7 +216,3 @@ hl.layer_rule({ match = { namespace = "logout_dialog" }, animation = "fade" })  
 hl.layer_rule({ match = { namespace = "selection" }, animation = "fade" })                  -- slurp
 hl.layer_rule({ match = { namespace = "wayfreeze" }, animation = "fade" })                  -- wayfreeze
 hl.layer_rule({ match = { namespace = "launcher" }, animation = "popin 80%", blur = true }) -- Fuzzel
-
--- Shell
-hl.layer_rule({ match = { namespace = "caelestia-(border-exclusion|area-picker)" }, no_anim = true })
-hl.layer_rule({ match = { namespace = "caelestia-(drawers|background)" }, animation = "fade" })
